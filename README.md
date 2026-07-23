@@ -1,4 +1,4 @@
-# 🍽️ Bella Cucina — Restaurant Landing Page
+# Bella Cucina — Restaurant Landing Page
 A modern, responsive restaurant landing page built with pure HTML & CSS. Designed for **Bella Cucina**, a fictional Italian restaurant, showcasing its menu, chefs, reservation packages, and customer reviews.
 
 ## 🔗 Live Demo
@@ -13,7 +13,7 @@ A modern, responsive restaurant landing page built with pure HTML & CSS. Designe
 - **Customer Reviews** — 3 testimonial cards with photos, names, and star ratings
 - **Footer** — Contact details and social links
 
-## 🎨 Design & CSS Techniques Used
+## Design & CSS Techniques Used
 - ✅ Flexbox
 - ✅ CSS Grid
 - ✅ Media Queries (Responsive Design)
@@ -25,18 +25,18 @@ A modern, responsive restaurant landing page built with pure HTML & CSS. Designe
 - ✅ Custom Buttons
 - ✅ Mobile-First Responsive Layout
 
-## 📱 Responsive Breakpoints
-| Device | Width | Layout |
-| Desktop | > 900px | 4 dish cards / 3 package cards per row, 3-column menu grid |
-| Tablet | 600px – 900px | 2 cards per row |
-| Mobile | < 600px | Single-column stacked layout |
+## Responsive Breakpoints
+ Device = Width - Layout 
+ 1.Desktop = > 900px - 4 dish cards / 3 package cards per row, 3-column menu grid 
+ 2.Tablet = 600px – 900px - 2 cards per row 
+ 3.Mobile = < 600px - Single-column stacked layout 
 
-## 🛠️ Built With
+## Built With
 - HTML5
 - CSS3 (Flexbox, Grid, Media Queries, Animations)
 - [Unsplash](https://unsplash.com/) for placeholder images
 
-## 📂 Project Structure
+## Project Structure
 1.`README.md`— Project documentation
 2.`index.html` — Main HTML structure
 3.`style1.css` — All styling and responsive design
